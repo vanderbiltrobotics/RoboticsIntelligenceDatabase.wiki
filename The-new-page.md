@@ -1,6 +1,6 @@
 # This is the header for the new page
 
-##table of contents
+## table of contents
 [Rick and Morty](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/The-new-page#rick-and-morty-quote-thing)
 
 ### rick and Morty quote thing
