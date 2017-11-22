@@ -3,6 +3,7 @@
     * [How to Use](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki#how-to-use-this-wiki)
     * [Vanderbilt Pro Tips](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Vanderbilt-Pro-Tips)
 * [Programming](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Programming)
+    * [ROSMOD](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/ROSMOD-Resouces)
 * [Electrical](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Electrical)
     * [Component Guide](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Guide-to-Electrical-Components)
 * [Design](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design)
