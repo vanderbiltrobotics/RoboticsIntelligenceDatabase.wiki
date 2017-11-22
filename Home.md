@@ -8,6 +8,29 @@ This was designed to give members of the Vanderbilt Robotics club a centralized 
     * add a page to the wiki
     * get familiar with the wiki
 
+### Topics up for Grabs
+
+* Digging Mechanisms
+    * augers
+    * scoops
+* Drive trains
+* Mechanical Design
+    * Mechanics of Materials
+* Electrical Components
+    * IMUs
+        * The specific one we are using
+    * Encoder
+        * The specific one we are using
+* Microcontrollers, SOCs
+    * Raspberry Pi
+    * Beaglebone Black
+    * Beaglebone Blue
+    * Arduinos
+* Machine Learning
+* Programming
+    *Data Stuctures
+    *Embedded Systems Topics
+
 ## This Wiki
 
 ### How to create and edit a Github wiki Page
