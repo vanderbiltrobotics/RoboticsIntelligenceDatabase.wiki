@@ -4,3 +4,7 @@ This was designed to give members of the Vanderbilt Robotics club a centralized 
 
 [Robotics Inteligence Wiki](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/How-to-use-this-Wiki)
 
+## Team and Club Updates
+
+## How to Use this wiki
+
