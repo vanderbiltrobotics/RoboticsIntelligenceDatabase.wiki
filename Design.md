@@ -18,5 +18,3 @@
 12. [Part12](https://www.youtube.com/watch?v=jaBIvCacLPw)
 13. [Part13](https://www.youtube.com/watch?v=RTyka0NHLdA&t=34s)
 
-### Installation Instructions
-
