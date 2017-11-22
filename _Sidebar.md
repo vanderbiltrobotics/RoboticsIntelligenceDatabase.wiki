@@ -3,6 +3,7 @@
     * [How to Use](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki#how-to-use-this-wiki)
 * [Programming](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Programming)
 * [Electrical](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Electrical)
+    *[Component Guide](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Guide-to-Electrical-Components)
 * [Design](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design)
     * [Autodesk Inventor Beginner](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design#autodesk-inventor-beginner)
 * [Systems Engineering](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Systems-Engineering)
