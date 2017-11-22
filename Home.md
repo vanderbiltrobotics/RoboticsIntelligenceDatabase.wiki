@@ -1,8 +1,6 @@
 # Welcome to the Robotics Inteligence Database wiki!
 
-This was designed to give members of the Vanderbilt Robotics club a centralized location that stores everything you need to create. Topics in this database include mechanical design, electronics, programming, systems engineering and more. This is where we will store all of the information that we collect! Below are resources that tell you how to navigate, contribute to, and use the database to the fullest!
-
-[Robotics Inteligence Wiki](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/How-to-use-this-Wiki)
+This was designed to give members of the Vanderbilt Robotics club a centralized location that stores all the resources you need to create your robot. We will culminate all of our collective knowledge into this database to decrease the amount of daunting research you do to accomplish a task and to increase the efficiency of actually competing the task and "doing robotics". If you cannot find something in the database that you need to know pleas to it research yourself and, please, PLEASE, I BEG YOU, add the resources you used to this database. Topics in this database include mechanical design, electronics, programming, systems engineering and more. Below are resources that tell you how to navigate, contribute to, and use the database to the fullest!
 
 ## Team and Club Updates
 
