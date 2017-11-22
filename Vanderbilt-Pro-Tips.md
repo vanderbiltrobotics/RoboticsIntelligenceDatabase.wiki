@@ -31,6 +31,8 @@ Friday: 11 a.m. – 3 p.m.
 
 # Majors and Classes you may take
 
+Please add information
+
 ## Mechanical
 
 ## Electrical
@@ -41,7 +43,7 @@ Friday: 11 a.m. – 3 p.m.
 
 ## Civil
 
-##BME
+## BME
 
 # Happiness
 
