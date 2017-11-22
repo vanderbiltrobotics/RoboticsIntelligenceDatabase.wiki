@@ -29,6 +29,20 @@ Wednesday & Thursday: 2 – 5 p.m.
 
 Friday: 11 a.m. – 3 p.m.
 
+# Majors and Classes you may take
+
+## Mechanical
+
+## Electrical
+
+## Computer Science
+
+## Computer Engineering
+
+## Civil
+
+##BME
+
 # Happiness
 
 * [Millennial Happiness](https://www.youtube.com/watch?v=hER0Qp6QJNU) -Talk with Simon Sinek
