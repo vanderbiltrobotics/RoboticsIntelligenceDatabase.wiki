@@ -4,6 +4,10 @@ This was designed to give members of the Vanderbilt Robotics club a centralized 
 
 ## Team and Club Updates
 
+* We are on thanksgiving break
+    * add a page to the wiki
+    * get familiar with the wiki
+
 ## This Wiki
 
 ### How to create and edit a Github wiki Page
