@@ -1,4 +1,4 @@
 * [Programming](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Programming)
-* [Electrical]
+* [Electrical](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Electrical)
 * [Design]
 * [Systems Engineering]
