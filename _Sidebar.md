@@ -1,6 +1,6 @@
 * [Home](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki)
     * [Updates](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki#team-and-club-updates)
-    * [How to Use](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki#how-to-use-this-wiki)
+    * [How to Use](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki#this-wiki)
     * [Vanderbilt Pro Tips](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Vanderbilt-Pro-Tips)
 * [Programming](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Programming)
     * [ROSMOD](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/ROSMOD-Resouces)
