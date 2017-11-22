@@ -1,5 +1,5 @@
 [Home](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki)
-    * [Updates]()
+    * [Updates](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki#team-and-club-updates)
     * [How to Use]()
 * [Programming](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Programming)
 * [Electrical](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Electrical)
