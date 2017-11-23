@@ -10,3 +10,18 @@ In more simple terms, control theory is about accurately and precisely controlli
 Figure 1: Block Diagram of a feedback loop (Wikipedia)
 
 The controller is responsible for measuring the process variable (PV) and comparing it to a reference/set point (SP). The difference between the process variable and set point is called the error (or SP-PV error). The error is used to generate an input to the system, whose response is again measured by a sensor and fed back into the controller.
+
+One example of a control system is the cruise control on a car. The cruise speed the driver sets is the set point. The cars ECU (electronic control unit) will constantly monitor the speed of the the car, which is the process variable (PV). The error is used to determine whether the car should increase the throttle, reduce the throttle, or brake.
+
+This is an example of a single-input single-output (SISO) controller. More complicated systems may utilize multiple-input multiple-output (MIMO) controllers.
+
+## "Bang Bang" Controller
+Bang bang controllers are one of the simplest types of controller. The controller simply switches to a constant control input until the set point is reached, after which is switches to zero control input. For example, take a motor that needs to turn exactly 360 degrees. The controller will first set a constant power output to the motor. Once the encoder reads 360 degrees, it will turn off the motor. In an ideal system with no inertia, this would result in near-perfect control. However, due to latency in the controller processing and the acceleration/deceleration of the motor, bang-bang controllers tend to overshoot past the reference point.
+GRAPH HERE
+
+### Advantages
+* Very simple control algorithm, not compute intensive
+
+### Disadvantages
+* Tends to overshoot the set point
+
