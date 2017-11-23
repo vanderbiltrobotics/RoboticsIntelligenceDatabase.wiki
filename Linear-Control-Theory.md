@@ -17,7 +17,9 @@ This is an example of a single-input single-output (SISO) controller. More compl
 
 ## "Bang Bang" Controller
 Bang bang controllers are one of the simplest types of controller. The controller simply switches to a constant control input until the set point is reached, after which is switches to zero control input. For example, take a motor that needs to turn exactly 360 degrees. The controller will first set a constant power output to the motor. Once the encoder reads 360 degrees, it will turn off the motor. In an ideal system with no inertia, this would result in near-perfect control. However, due to latency in the controller processing and the acceleration/deceleration of the motor, bang-bang controllers tend to overshoot past the reference point.
-GRAPH HERE
+
+[[https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/blob/master/Linear%20Control%20Theory/Bang-Bang%20Controller%20pos%20v%20time%20graph.PNG]]
+Figure 2: Position vs. Time graph of a typical Bang-Bang controller
 
 ### Advantages
 * Very simple control algorithm, not compute intensive
