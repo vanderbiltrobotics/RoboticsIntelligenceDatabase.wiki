@@ -18,8 +18,8 @@ This was designed to give members of the Vanderbilt Robotics club a centralized 
 * Mechanical Design
     * Mechanics of Materials
 * Electrical Components
-    * IMUs
-        * The specific one we are using
+    * ~~IMUs~~
+        * ~~The specific one we are using~~
     * Encoder
         * The specific one we are using
 * Microcontrollers, SOCs
