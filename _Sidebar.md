@@ -6,6 +6,7 @@
     * [ROSMOD](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/ROSMOD-Resouces)
 * [Electrical](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Electrical)
     * [Component Guide](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Guide-to-Electrical-Components)
+        * [IMU](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/IMU)
 * [Design](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design)
     * [Autodesk Inventor Beginner](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design#autodesk-inventor-beginner)
 * [Systems Engineering](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Systems-Engineering)
