@@ -1,4 +1,4 @@
-# Welcome to the Robotics Inteligence Database wiki!
+# Welcome to the Robotics Intelligence Database wiki!
 
 This was designed to give members of the Vanderbilt Robotics club a centralized location that stores all the resources you need to create your robot. We will culminate all of our collective knowledge into this database to decrease the amount of daunting research you do to accomplish a task and to increase the efficiency of actually "doing robotics". If you cannot find something in the database that you need to know, please research it and, please, PLEASE, I BEG YOU, add the resources you find to this database; it could be in the form of links paragraphs, images, videos, etc. Topics in this database include mechanical design, electronics, programming, systems engineering and more. Below are resources that tell you how to navigate, contribute to, and use the database to the fullest, as well as team and club information.
 
@@ -11,9 +11,10 @@ This was designed to give members of the Vanderbilt Robotics club a centralized 
 ### Topics up for Grabs
 
 * Digging Mechanisms
-    * augers
-    * scoops
-* Drive trains
+* Drivetrain
+    * Wheels
+    * Motors
+    * Gears, Ratios
 * Mechanical Design
     * Mechanics of Materials
 * Electrical Components
@@ -23,13 +24,12 @@ This was designed to give members of the Vanderbilt Robotics club a centralized 
         * The specific one we are using
 * Microcontrollers, SOCs
     * Raspberry Pi
-    * Beaglebone Black
-    * Beaglebone Blue
+    * Beaglebone Black, Beaglebone Blue
     * Arduinos
 * Machine Learning
 * Programming
-    *Data Stuctures
-    *Embedded Systems Topics
+    * Data Structures
+    * Embedded Systems Topics
 
 ## This Wiki
 
