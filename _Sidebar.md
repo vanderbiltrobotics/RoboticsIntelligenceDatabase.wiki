@@ -4,6 +4,7 @@
     * [Vanderbilt Pro Tips](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Vanderbilt-Pro-Tips)
 * [Programming](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Programming)
     * [ROSMOD](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/ROSMOD-Resouces)
+    * [Data Structures](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/Data-Structures)
 * [Electrical](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Electrical)
     * [Component Guide](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Guide-to-Electrical-Components)
         * [IMU](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/IMU)
