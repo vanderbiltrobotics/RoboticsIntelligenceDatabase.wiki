@@ -16,7 +16,7 @@ Example:
 The programmer provides the inputs but not the targets. This type of machine learning seeks to find some sort of relationship among points in the data. Includes clustering. 
 Example:
 
-###Reinforcement
+### Reinforcement
 This type of machine learning seeks to maximize utility (satisfaction/reward). This does not necessarily imply minimizing losses as in supervised machine learning. It is intended to model human behavior in seeking maximal benefit based on incentives provided. 
 Example: 
 
