@@ -26,7 +26,7 @@ This was designed to give members of the Vanderbilt Robotics club a centralized 
     * Raspberry Pi
     * Beaglebone Black, Beaglebone Blue
     * Arduinos
-* Machine Learning
+* ~~Machine Learning~~
 * Programming
     * Data Structures
     * Embedded Systems Topics
