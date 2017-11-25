@@ -6,13 +6,13 @@ Contrary to "standard I/O (input and output)", machine learning is the process b
 Components of a Machine Learning Algorithm:
 Data --> Model --> Objective Function --> Optimization Algorithm --> Data
 
-##Types of Machine Learning
+## Types of Machine Learning
 
-###Supervised
+### Supervised
 The programmer provides the inputs and the targets. This type of machine learning seeks to minimize losses in order to improve accuracy. Includes linear regression and classification. 
 Example: 
 
-###Unsupervised
+### Unsupervised
 The programmer provides the inputs but not the targets. This type of machine learning seeks to find some sort of relationship among points in the data. Includes clustering. 
 Example:
 
