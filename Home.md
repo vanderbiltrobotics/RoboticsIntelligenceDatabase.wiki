@@ -12,7 +12,7 @@ This was designed to give members of the Vanderbilt Robotics club a centralized 
 
 * Digging Mechanisms
 * Drivetrain
-    * Wheels
+    * ~~Wheels~~
     * Motors
     * Gears, Ratios
 * Mechanical Design
