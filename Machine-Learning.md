@@ -3,9 +3,15 @@
 
 Contrary to "standard I/O (input and output)", machine learning is the process by which a program discovers on its own how to optimally perform an action by independently adapting to new conditions. Machine learning algorithms are widely used in everything from Google's search engine to self-driving cars and are heavily based on statistical methods. 
 
-Components of a Machine Learning Algorithm:  
+**Components of a Machine Learning Algorithm:**  
 _Note: should not be treated as steps_  
+  
 Data --> Model --> Objective Function --> Optimization Algorithm --> Data  
+
+Data: self-explanatory (i.e. historical data)  
+Model: defined by weights and biases, analogous to slope and intercept respectively in statistics  
+Objective Function: determines the accuracy of model when compared to target values  
+Optimization Algorithm: as the name suggests, optimizes the model for greater accuracy by various means  
 
 ## Types of Machine Learning
 
