@@ -11,6 +11,7 @@
         * [IMU](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/IMU)
 * [Design](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design)
     * [Autodesk Inventor Beginner](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design#autodesk-inventor-beginner)
+    * [Wheel Selection](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/Wheel-Selection)
 * [Systems Engineering](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Systems-Engineering)
     * [Linear Control Theory](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Linear-Control-Theory)
     * [Machine Learning](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/Machine-Learning)
