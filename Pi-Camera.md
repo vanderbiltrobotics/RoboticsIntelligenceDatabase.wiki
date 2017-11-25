@@ -24,7 +24,7 @@ Type the following code into _newFile_:
     {
         Mat image; // creates empty matrix that will hold image data
         cap >> image; // get a new frame from camera
-        imshow("image", image) // displays camera image on window titled “image”
+        imshow("image", image); // displays camera image on window titled “image”
         if(waitKey(30) >= 0) break;  // gives “imshow” enough time to process event before loop repeats 
     }
 `}`
