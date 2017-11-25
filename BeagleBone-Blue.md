@@ -14,5 +14,7 @@ The [BeagleBone Blue](https://beagleboard.org/blue) is a Linux-based computer de
   * Other easy connect interfaces: GPS, DSM2 radio, UARTs, SPI, I2C, analog, buttons, LEDs
 
 [BeagleBone Blue GitHub Repository](https://github.com/beagleboard/beaglebone-blue)
+
 [Getting Started with BeagleBone Blue](https://beagleboard.org/getting-started)
+
 [Additional help getting familiar with the BB Blue](https://beagleboard.org/Support/bone101)
