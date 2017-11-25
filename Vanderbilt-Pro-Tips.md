@@ -60,5 +60,6 @@ Friday: 11 a.m. – 3 p.m.
 ## Sci-Fi
 * The Martian by Andy Weir
 * The Foundation Series by Isaac Asimov
+* Cryptonomicon by Neal Stephenson
 
 ## Non-fiction
