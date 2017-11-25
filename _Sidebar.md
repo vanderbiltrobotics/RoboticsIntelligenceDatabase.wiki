@@ -11,3 +11,4 @@
     * [Autodesk Inventor Beginner](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design#autodesk-inventor-beginner)
 * [Systems Engineering](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Systems-Engineering)
     * [Linear Control Theory](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Linear-Control-Theory)
+    * [Machine Learning](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/Machine-Learning)
