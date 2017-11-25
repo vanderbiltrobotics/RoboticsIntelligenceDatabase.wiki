@@ -10,6 +10,7 @@
     * [Component Guide](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Guide-to-Electrical-Components)
         * [IMU](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/IMU)
         * [Pi Camera, Open CV](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/Pi-Camera)
+    * Microcontrollers
         * [BeagleBone Blue](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/BeagleBone-Blue)
 * [Design](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design)
     * [Autodesk Inventor Beginner](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Design#autodesk-inventor-beginner)
