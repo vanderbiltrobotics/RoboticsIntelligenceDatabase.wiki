@@ -8,6 +8,7 @@
         * [Point Clouds](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/Point-Clouds)
 * [Electrical](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Electrical)
     * [Component Guide](https://github.com/vanderbiltrobotics/RoboticsInteligenceDatabase/wiki/Guide-to-Electrical-Components)
+        * [Measuring Mechanical States](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/Sensors-For-Measuring-Mechanical-States)
         * [IMU](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/IMU)
         * [Pi Camera, Open CV](https://github.com/vanderbiltrobotics/RoboticsIntelligenceDatabase/wiki/Pi-Camera)
     * Microcontrollers
