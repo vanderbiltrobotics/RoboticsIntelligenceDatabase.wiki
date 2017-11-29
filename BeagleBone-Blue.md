@@ -10,3 +10,5 @@ The BeagleBone Blue is capable of controlling 8 6V servo motors as well as 4 DC 
 * [Getting Started with BeagleBone Blue](https://beagleboard.org/getting-started)
 
 * [Additional help getting familiar with the BB Blue](https://beagleboard.org/Support/bone101)
+
+* [Beaglebone Blue Wiki](https://github.com/beagleboard/beaglebone-blue/wiki)
