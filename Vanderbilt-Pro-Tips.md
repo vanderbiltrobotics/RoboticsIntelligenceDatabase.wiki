@@ -56,6 +56,7 @@ Friday: 11 a.m. – 3 p.m.
 # Suggested Books
 ## Self-Improvement/Productivity
 * "How to Win Friends and Influence People" by Dale Carnegie
+* "7 Habits of Highly Effective People" by Stephen R. Covey
 
 ## Sci-Fi
 * The Martian by Andy Weir
