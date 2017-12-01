@@ -12,7 +12,7 @@ When designing a robot mechanically it's important to plan for the integration o
 * Analog sensor placed on the end of a shaft to measure radial position
 * Limited resolution based on the Analog to Digital converter onboard the microprocessor
 * Current position is absolute and tracked while system doesn't have power
-* Can only turn a maximum distance
+* Has a fixed rotational range of motion
 * Primary use case: On shaft with mechanically limited movement (Ex: Arm joint)
 
 ### Limit Switch
