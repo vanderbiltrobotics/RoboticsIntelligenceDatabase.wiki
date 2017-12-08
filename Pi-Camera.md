@@ -29,7 +29,7 @@ Type the following code into _newFile_:
     }
 `}`
 
-Save the file and go back to the terminal. Compile this file and create an executable by typing the following:"g++ _newFile_.c -o _newFile_".
+Save the file and go back to the terminal. Compile this file and create an executable by typing the following:"g++ _newFile_.cpp -o _newFile_".
 
 Final Step: To run your file, type the following: "./_newFile_"
 
