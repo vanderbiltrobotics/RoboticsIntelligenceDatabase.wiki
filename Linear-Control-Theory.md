@@ -64,5 +64,7 @@ Figure 4: Position vs. Time graph of a typical PI Controller
 Figure 5: Position vs. Time graph of a typical PID Controller
 
 ### Tuning the P.I.D. Controller
-The three gain constant for the P.I.D. loops are determined for a given system. They should be selected such that the system is critically damped. (Tuning P.I.D. is not something I [Swapnil] am well versed in. It would be awesome if somebody who knew more could write about this.
+The three gain constant for the P.I.D. loops are determined for a given system. They should be selected such that the system is critically damped.
+
+Tuning P.I.D. is not something I [Swapnil] am well versed in. It would be awesome if somebody who knew more could write about this.
 
