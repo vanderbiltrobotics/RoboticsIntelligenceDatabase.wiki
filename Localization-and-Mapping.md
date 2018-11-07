@@ -13,7 +13,7 @@ These are a collection of resources that I have found to be helpful in understan
    * The authors of this textbook are the leaders in the field of SLAM and probabilistic robotic techniques. This covers all of the fundamentals of the field with good details an explanation. It can be hard to translate the math into actual code, however.
 * [_SLAM course video lectures_](https://www.youtube.com/playlist?list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_), by Cyrill Stachniss @ University of Freiburg
    * This is a great lecture series on SLAM. He starts at the very basics to explain the motivation for SLAM and the basic mathematics principles driving it, but also goes in depth into actual implementation details. Complements the _Probabilistic Robotics_ textbook very well
-* [Kalman Filter Video Series](https://www.youtube.com/watch?v=CaCcOwJPytQ)
-   * This is a 55 video series on Kalman filters. It really dives deep into explaining the math behind them with plenty of good examples. I've only watched a few videos myself, but the ones I did watch are great.
+* [Kalman Filter Video Series](https://www.youtube.com/watch?v=CaCcOwJPytQ), by Michel van Biezen
+   * This is a 55 video series on Kalman filters. It really dives deep into explaining the math behind them with plenty of good examples. 
    
 
