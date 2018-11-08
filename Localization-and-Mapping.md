@@ -15,5 +15,7 @@ These are a collection of resources that I have found to be helpful in understan
    * This is a great lecture series on SLAM. He starts at the very basics to explain the motivation for SLAM and the basic mathematics principles driving it, but also goes in depth into actual implementation details. Complements the _Probabilistic Robotics_ textbook very well
 * [Kalman Filter Video Series](https://www.youtube.com/watch?v=CaCcOwJPytQ), by Michel van Biezen
    * This is a 55 video series on Kalman filters. It really dives deep into explaining the math behind them with plenty of good examples. 
+* [Simultaneous Localisation and Mapping (SLAM): Part I The Essential Algorithms](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/Durrant-Whyte_Bailey_SLAM-tutorial-I.pdf), by Hugh Durrant-Whyte and Tim Bailey
+   * Another good paper explaining basic algorithms and implementation - recommended by Dr. Peters
    
 
