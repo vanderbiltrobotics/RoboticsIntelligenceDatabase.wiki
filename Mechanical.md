@@ -2,7 +2,15 @@
 <!-- SUBTITLE: An Introduction to Design and Fabrication -->
 
 # Table of Contents
-* [Design Review and Broad Design Concepts](/mechanical/design)
-* [Robot Components](/mechanical/machine-components)
-* [Machining Information and Techniques](/mechanical/machining)
-* [Software Installation and Tutorials](./mechanical/software-installation-and-tutorials)
+* Design Review and Broad Design Concepts
+* Machining Information and Techniques
+* Software Installation and Tutorials
+
+# Components
+* [Bearings](Bearings)
+* [Belts](Belts)
+* [Fasteners](Fasteners)
+* [Gears](Gears)
+* [Motors](Motors)
+* [Shafts](Shafts)
+* [Shaft Couplers](Shaft Couplers)
