@@ -1,12 +1,8 @@
-<!-- TITLE: Mechanical -->
-<!-- SUBTITLE: An Introduction to Design and Fabrication -->
+## Machining Information and Techniques
+* [Bandsaw](Bandsaw)
+* [Grinder](Grinder)
 
-# Table of Contents
-* Design Review and Broad Design Concepts
-* Machining Information and Techniques
-* Software Installation and Tutorials
-
-# Components
+## Common Components
 * [Bearings](Bearings)
 * [Belts](Belts)
 * [Fasteners](Fasteners)
@@ -14,3 +10,7 @@
 * [Motors](Motors)
 * [Shafts](Shafts)
 * [Shaft Couplers](Shaft-Couplers)
+
+## Software Installation and Tutorials
+* [Autodesk Inventor](Autodesk-Inventor)
+* [Onshape](Onshape)
