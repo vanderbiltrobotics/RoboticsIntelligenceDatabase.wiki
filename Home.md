@@ -7,6 +7,9 @@ This was designed to give members of the Vanderbilt Robotics club a centralized 
 * [Mechanical](Mechanical)
 * [Programming](Programming)
 
+### Non-robotics Resources
+* [Vanderbilt Pro Tips](../Vanderbilt-Pro-Tips)
+
 ### Topics up for Grabs
 
 * Digging Mechanisms
