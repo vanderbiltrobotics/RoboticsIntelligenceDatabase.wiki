@@ -7,6 +7,7 @@
 [Intro to Microcontrollers](https://www.youtube.com/watch?v=CmvUY4S0UbI)
 
 ### To be completed
+* [Everything about Wire](Wire)
 * [Common Components](Common-Electrical-Components)
 * [Tools](Electrical-Tools)
 * [Design Process](Electrical-Design-Process)
