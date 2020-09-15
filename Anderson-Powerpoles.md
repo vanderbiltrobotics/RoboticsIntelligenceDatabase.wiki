@@ -1,5 +1,5 @@
 ## What are Anderson Powerpoles?
-Anderson Powerpoles are a common brand of electrical connectors. Anderson connectors come in two parts: the housing which is colored plastic and the metal crimp which goes inside the housing. In Anderson's naming conventions, PP refers to connectors which are modular can be rearranged into connectors with any number of positions, and SB refers to connectors with a fixed number of positions. The number after either PP or SB is the maximum current capacity of that connector, but this maximum is also determined by crimp in the housing. A given housing will support multiple sizes of crimps for different wire gauges and current capacities.
+Anderson Powerpoles are a common brand of electrical connectors. Anderson connectors come in two parts: the housing which is colored plastic and the metal crimp which goes inside the housing. In Anderson's naming conventions, PP refers to connectors which are modular can be rearranged into connectors with any number of positions, and SB refers to connectors with a fixed two positions. The number after either PP or SB is the maximum current capacity of that connector, but this maximum is also determined by crimp in the housing. A given housing will support multiple sizes of crimps for different wire gauges and current capacities.
 
 Powerpole housings and crimps can be relatively expensive. Crimps can only be used once, but **Powerpole housings are all reusable**. See the extraction tool for how to extract crimps from the housings. With the larger connectors, a small flat head screw driver can fulfill the same purpose.
 
@@ -13,6 +13,11 @@ We most frequently use the PP45 housing because it is the smallest in the Powerp
 | PP15       | 15                   | 20-16            |
 | PP30       | 30                   | 14-12            |
 | PP45       | 45                   | 12-10            |
+
+## Retention Clips
+![](https://powerwerx.azureedge.net/powerwerxpictures/powerwerx-retention-clips-for-pp153045-anderson-power-powerpole-connectors__7582_580.jpg)
+
+Securse PP45 housings together. ***Should be used on all PP45 housings on a robot.*** Robots produce a lot of vibration which is not ideal for connectors which can slip apart. This mechanism ensures that wire cannot accidentally become disconnected or mistaken disconnected by members of other subteams.
 
 ## PP75
 ![](https://powerwerx.azureedge.net/powerwerxpictures/75-amp-redblack-anderson-powerpole-connectors_580.jpg)
