@@ -3,10 +3,12 @@
 * [Anderson Powerpoles](Anderson-Powerpoles)
 * [Weather Pack Connectors](Weather-Pack-Connectors)
 * [LiPo Batteries](LiPo-Batteries)
-* [Everything about Wire](Wire)
 
 ### Random Videos
 [Intro to Microcontrollers](https://www.youtube.com/watch?v=CmvUY4S0UbI)
+
+### Work in Progress
+* [Everything about Wire](Wire)
 
 ### To be completed
 * [Single-Board Computers](Single-Board-Computers)
