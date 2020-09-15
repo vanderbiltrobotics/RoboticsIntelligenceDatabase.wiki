@@ -5,6 +5,7 @@ Powerpole housings and crimps can be relatively expensive. Crimps can only be us
 
 ## How to install Anderson Powerpoles
 This video is great! I highly recommend watching all of it because he does a great job at explaining all of the small details you need to know.
+
 [![](http://img.youtube.com/vi/QzLvdR6X81k/0.jpg)](http://www.youtube.com/watch?v=QzLvdR6X81k "")
 
 ## PP45
