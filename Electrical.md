@@ -1,6 +1,7 @@
 ### Electrical Topics
 * [Crimping](Crimping)
 * [Anderson Powerpoles](Anderson-Powerpoles)
+* [Weather Pack Connectors](Weather-Pack-Connectors)
 * [LiPo Batteries](LiPo-Batteries)
 * [Everything about Wire](Wire)
 
