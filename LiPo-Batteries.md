@@ -3,7 +3,7 @@ Lithium polymer batteries (commonly called LiPo) are frequently used in drones a
 ![](https://cdn-global-hk.hobbyking.com/media/catalog/product/cache/1/image/660x415/17f82f742ffe127f42dca9de82fb58b1/1/9/191708.jpg)
 
 ## Safety Warnings
-LiPo batteries are perfectly safe if treated properly, but it is important to know the potential risks and take measure to mitigate them. Here is an example of what happens if a LiPo battery is punctured. Note that this battery is much smaller than the capacity of batteries which we normally use.
+LiPo batteries are perfectly safe if treated properly, but it is important to know the potential risks and take measures to mitigate them. Here is an example of what happens if a LiPo battery is punctured. Note that this battery is much smaller than the capacity of batteries which we normally use.
 
 [![](http://img.youtube.com/vi/wUFxlf4fXjo/0.jpg)](http://www.youtube.com/watch?v=wUFxlf4fXjo "")
 
