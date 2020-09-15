@@ -19,3 +19,24 @@ Weather Pack terminals are crimped onto wires before being inserted into a housi
 Seals are placed on the wire at the back of the terminal to ensure a seal at the back of the housing. Seals should be placed over the wire before stripping and crimping. The seal should only be on the insulation of the wire and not the bare conductor. Seals come in color coded versions for different sizes of wire: Green 20-18 AWG, Gray 16-14 AWG, and Blue 12-10 AWG.
 
 ![](https://www.whiteproducts.com/images/terminalsseals_files/281_Weather_Pack_Seals_278.jpg)
+
+## Video: Crimping, Assembling, and Disassembling
+- Watch first 3 minutes
+
+[![](http://img.youtube.com/vi/wuL5ZU_SviI/0.jpg)](http://www.youtube.com/watch?v=wuL5ZU_SviI "")
+
+## Tools
+### 20-18 and 16-14 Crimper
+Crimps 20-18 AWG and 16-14 AWG terminals and seals in one motion.
+
+![](https://www.whiteproducts.com/images/weatherpacktools_files/440_T-12-Montage.jpg)
+
+### 12-10 AWG Crimper
+Crimps 12-10 AWG crimps and seals in two steps. First, crimp the terminal in either the 12 or 10 AWG hole. Second, crimp the seal to the insulation in the center hole.
+
+![](https://www.whiteproducts.com/images/weatherpacktools_files/440_T-17-Montage-435.jpg)
+
+### Extraction Tool
+Before using the extraction tool, raise the wire retention mechanism. Then, insert the tool into the position you want to remove and pull out the wire.
+
+![](https://www.whiteproducts.com/images/weatherpacktools_files/440_T-3-435.jpg)
