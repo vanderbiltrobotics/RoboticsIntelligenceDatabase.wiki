@@ -36,6 +36,9 @@ Unlike other battery technologies, LiPo batteries have a relatively large voltag
 The nominal voltage is just the average cell voltage which is useful for calculating energy capacity.
 
 ## LiPo Storage
+![](https://images-na.ssl-images-amazon.com/images/I/61iE0ieZrwL._AC_SL1000_.jpg)
+
+
 Storing LiPo batteries fully charged or fully discharged is not good for the lifetime of a battery. **A battery should be stored with a cell voltage of 3.8V to maximize battery lifetime**. An improperly stored battery will slowly start to puff. A puffed LiPo battery should immediately be safely discharged and properly disposed of. However, it is also necessary to keep charged batteries on hand for use with the robot, and it is safe keep them fully charged for testing days or the days of competition. Batteries at 3.8V can still be used for small scale testing, but you must be careful to not go below 3.3V.
 
 ## Additional Resources
