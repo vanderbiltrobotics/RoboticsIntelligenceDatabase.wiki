@@ -24,6 +24,8 @@ The capacity of LiPo batteries is given in mAh (milli-amp hour) or Ah (amp hour)
 The discharge rating of a LiPo battery will often be given as 5C, or 15C. This rating corresponds to the number of times the battery could be fully discharged in one hour. For example, a 5C battery could be fully discharged in 60 mins / 5C = 12 minutes. This number can be combined with the Ah rating to determine the maximum output current of a battery. The formula is the maximum current (A) = (the amp-hour rating) x (the C rating). For example, a 10Ah 5C battery has a maximum output current of 50 amps. However, do not always trust this rating; it is often exaggerated, and you should use common sense with the wire gauge of the battery leads.
 
 ## Charging
+Always use the **balance charge** feature. This mode requires attaching the balance lead to the charger so that it can read and balance the charge of each individual cell. Batteries should be charged while in the fireproof bag if possible. The temperature of the battery should always be monitored while charging to make sure it doesn't get hot. Note that the charger will get hot during this process and shouldn't be touching the battery.
+
 [![](http://img.youtube.com/vi/DMuZsfTqMK8/0.jpg)](http://www.youtube.com/watch?v=DMuZsfTqMK8 "")
 
 ## LiPo Cell Voltages
