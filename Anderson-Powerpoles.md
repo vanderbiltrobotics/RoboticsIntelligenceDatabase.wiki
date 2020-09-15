@@ -1,5 +1,7 @@
 ## What are Anderson Powerpoles?
-Anderson Powerpoles are a common brand of electrical connectors. Anderson connectors come in two parts: the housing which is colored plastic and the metal crimp which goes inside the housing. In Anderson's naming conventions, PP refers to connectors which are modular can be rearranged into connectors with any number of positions, and SB refers to connectors with a fixed two positions. The number after either PP or SB is the maximum current capacity of that connector, but this maximum is also determined by crimp in the housing. A given housing will support multiple sizes of crimps for different wire gauges and current capacities.
+Anderson Powerpoles are a common brand of electrical connectors. Anderson connectors come in two parts: the housing which is colored plastic and the metal crimp which goes inside the housing.
+
+In Anderson's naming conventions, PP refers to connectors which are modular can be rearranged into connectors with any number of positions, and SB refers to connectors with a fixed two positions. The number after either PP or SB is the maximum current capacity of that connector, but this maximum is also determined by crimp in the housing. A given housing will support multiple sizes of crimps for different wire gauges and current capacities.
 
 Powerpole housings and crimps can be relatively expensive. Crimps can only be used once, but **Powerpole housings are all reusable**. See the extraction tool for how to extract crimps from the housings. With the larger connectors, a small flat head screw driver can fulfill the same purpose.
 
