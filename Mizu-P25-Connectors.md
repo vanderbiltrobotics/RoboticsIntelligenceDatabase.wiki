@@ -5,16 +5,16 @@ We use the Molex Mizu-P25 Mini connectors for signal level wires, such as CAN Bu
 
 ## Connectors
 The connectors come in male and female variants called plugs and receptacles.
-### Plug
-![](https://www.molex.com/mx_upload/family/splash_proof/MizuP25_Plug_Hsg_52266_smi.jpg)
-### Receptacle
-![](https://www.molex.com/mx_upload/family/splash_proof/MizuP25_Recpt_Hsg_52213_smi.jpg)
+### Plug (Part# 522660211)
+![](https://www.molex.com/pdm_docs/iso/52266_b3jfhiux_iso.gif)
+### Receptacle (Part# 522130211)
+![](https://www.molex.com/pdm_docs/iso/52213_b3jk4b03_iso.gif)
 
 ## Terminals
 The terminals come in male and female variants. Unlike other connectors, the Mizu-P25 terminals only come in one size which supports either 22 or 20 AWG wire. The **male terminals fit in the plug housing**, and the **female terminals fit in the receptacle housing**.
-### Male
+### Male (Part# 501478000 / 501478100)
 ![](https://www.molex.com/pdm_docs/iso/50147a.gif)
-### Female
+### Female (Part# 501488000 / 501488100)
 ![](https://www.molex.com/pdm_docs/iso/50148a.gif)
 
 ## Assembly Instructions
@@ -25,12 +25,12 @@ See [this specification](https://www.molex.com/pdm_docs/as/AS-50147-001-001.pdf)
 3. Push in the end cap of the housing (See assembly guide)
 
 ## Tools
-### Crimper
+### Crimper (Part# 638118600)
 This crimper is stupidly expensive. Please treat it well and don't lose it. It makes crimping the tiny connection relatively easy, and it's virtually impossible to crimp without this specialized tool.
 
 ![](https://www.molex.com/pdm_docs/iso/Type4D_iso.gif)
 
-### Extraction Tool
+### Extraction Tool (Part# 638132700)
 See page 6 of [this guide](https://www.molex.com/pdm_docs/ats/ATS-638132700-001.pdf) on how to use this tool. We don't currently own this tool, but you could probably replicate it.
 
 ![](https://www.molex.com/pdm_docs/iso/638132700_ISO.gif)
