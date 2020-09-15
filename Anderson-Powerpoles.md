@@ -4,7 +4,7 @@ Anderson Powerpoles are a common brand of electrical connectors. Anderson connec
 Powerpole housings and crimps can be relatively expensive. Crimps can only be used once, but **Powerpole housings are all reusable**. See the extraction tool for how to extract crimps from the housings. With the larger connectors, a small flat head screw driver can fulfill the same purpose.
 
 ## How to install Anderson Powerpoles
-This video is great! I highly recommend watching all of it because he does a great job at explaining all of the small details you need to know.
+This video is great! I highly recommend watching all of it because he does a great job at explaining all of the small details you need to know. However, you should never solder crimps. A crimp is not designed to be used with solder, and a good crimp creates a cold weld which is just as good as a soldered connection.
 
 [![](http://img.youtube.com/vi/QzLvdR6X81k/0.jpg)](http://www.youtube.com/watch?v=QzLvdR6X81k "")
 
@@ -43,6 +43,7 @@ We have used the PP75 series for battery connectors because of their larger curr
 
 - Used for PP15, PP30, and PP45 crimps
 - Numbers on crimper correspond to crimp: 15, 30, 45
+- If you need to release the crimper before completing the crimp, push up on nub between the handles and squeeze slightly.
 
 ### Powerpole Extraction Tool
 ![](https://powerwerx.azureedge.net/powerwerxpictures/powerwerx-powerpole-insertion-removal-extraction-tool__1545_580.jpg)
