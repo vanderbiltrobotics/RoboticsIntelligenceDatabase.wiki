@@ -9,8 +9,13 @@ Weather Pack Connectors come in both male and female variants, called towers and
 ![](https://www.whiteproducts.com/images/connectors_files/210_WPS-2-203.jpg)
 
 ## Terminals
-Weather Pack terminals are crimped onto wires before being inserted into a housing. The terminals come in three sizes to support different sizes of wire: 20-18 AWG, 16-14 AWG, and 12 AWG. Terminals must be crimped onto the wire with the correct tool to ensure a proper fit into the housing and a good electrical connection.
+Weather Pack terminals are crimped onto wires before being inserted into a housing. The terminals come in three sizes to support different sizes of wire: 20-18 AWG, 16-14 AWG, and 12-10 AWG. Terminals must be crimped onto the wire with the correct tool to ensure a proper fit into the housing and a good electrical connection.
 ### Male
 ![](https://www.whiteproducts.com/images/terminalsseals_files/200_WPM-12-WPM-15-203.jpg)
 ### Female
 ![](https://www.whiteproducts.com/images/terminalsseals_files/200_WPF-12-WPF-15-203.jpg)
+
+## Seals
+Seals are placed on the wire at the back of the terminal to ensure a seal at the back of the housing. Seals should be placed over the wire before stripping and crimping. The seal should only be on the insulation of the wire and not the bare conductor. Seals come in color coded versions for different sizes of wire: Green 20-18 AWG, Gray 16-14 AWG, and Blue 12-10 AWG.
+
+![](https://www.whiteproducts.com/images/terminalsseals_files/281_Weather_Pack_Seals_278.jpg)
