@@ -49,3 +49,6 @@ Crimps 12-10 AWG crimps and seals in two steps. First, crimp the terminal in eit
 Before using the extraction tool, raise the wire retention mechanism. Then, insert the tool into the position you want to remove and pull out the wire.
 
 ![](https://www.whiteproducts.com/images/weatherpacktools_files/440_T-3-435.jpg)
+
+## Buying them
+We have had success buying them from [Waytek](https://www.waytekwire.com/products/20/Aptiv-Weather-Pack-Connectors/). You should be able to also find them on Mouser, but Waytek seemed to have better prices and be more convenient.
