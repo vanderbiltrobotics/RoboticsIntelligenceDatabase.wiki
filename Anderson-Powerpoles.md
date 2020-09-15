@@ -1,6 +1,8 @@
 ## What are Anderson Powerpoles?
 Anderson Powerpoles are a common brand of electrical connectors. Anderson connectors come in two parts: the housing which is colored plastic and the metal crimp which goes inside the housing. In Anderson's naming conventions, PP refers to connectors which are modular can be rearranged into connectors with any number of positions, and SB refers to connectors with a fixed number of positions. The number after either PP or SB is the maximum current capacity of that connector, but this maximum is also determined by crimp in the housing. A given housing will support multiple sizes of crimps for different wire gauges and current capacities.
 
+Powerpole housings and crimps can be relatively expensive. Crimps can only be used once, but **Powerpole housings are all reusable**. See the extraction tool for how to extract crimps from the housings. With the larger connectors, a small flat head screw driver can fulfill the same purpose.
+
 ## PP45
 ![](https://powerwerx.azureedge.net/powerwerxpictures/45-amp-unassembled-redblack-anderson-powerpole-connectors_580.jpg)
 
@@ -12,7 +14,33 @@ We most frequently use the PP45 housing because it is the smallest in the Powerp
 | PP30       | 30                   | 14-12            |
 | PP45       | 45                   | 12-10            |
 
+## PP75
+![](https://powerwerx.azureedge.net/powerwerxpictures/75-amp-redblack-anderson-powerpole-connectors_580.jpg)
+
+We have used the PP75 series for battery connectors because of their larger current capacity and wire gauge support. **Don't let the image fool you**, they are about 2-3x as big as a PP45 housing. This housing uses the same terminals as the SB50 and supports either 6, 8, or 10 gauge.
+
+## SB Series
+![](https://powerwerx.azureedge.net/powerwerxpictures/sb50-sb-series-50-amp-anderson-powerpole-kit_580.jpg)
+
+- For high current or voltage applications, the SB series provides a slightly smaller package than an equivalent PP connector, but with only two positions.
+- Same as the PP series, **don't let the picture fool you**, the high current connectors are massive.
+- ***The SB series are all keyed by color!*** This means that a green connector will not fit into a blue connector. This mechanism is desirable for certain applications where it would be dangerous to connect two things using the same connector. This is not a feature of the PP series.
+
 ## Tools
+
+### PP45 Crimper
+![](https://powerwerx.azureedge.net/powerwerxpictures/tricrimp-the-best-powerpole-crimping-tool-for-15-30-and-45-amp-contacts__5240_580.jpg)
+
+- Used for PP15, PP30, and PP45 crimps
+- Numbers on crimper correspond to crimp: 15, 30, 45
+
+### Powerpole Extraction Tool
+![](https://powerwerx.azureedge.net/powerwerxpictures/powerwerx-powerpole-insertion-removal-extraction-tool__1545_580.jpg)
+
+- Extract PP15, PP30, and PP45 crimps from PP45 housings
+- Use by inserting hook under the crimp and bending it upward
+- Crimps need to be bent back into shape before re-inserting them
+- **Can also be useful for pushing PP15 crimps into the housings**
 
 ## Buying Powerpoles
 ![](https://powerwerx.com/)
