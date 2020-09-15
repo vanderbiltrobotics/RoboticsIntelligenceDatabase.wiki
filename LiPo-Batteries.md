@@ -10,7 +10,7 @@ LiPo batteries are perfectly safe if treated properly, but it is important to kn
 [**Please read this entire guide on safety measures for LiPos.**](http://thedronegirl.com/2015/02/07/lipo-battery/#:~:text=Always%20use%20a%20fire%20proof,to%20set%20the%20battery%20off.) You should know this entire list, but I will list the specific measures we take.
 - Puffed or damaged batteries should immediately be safely discharged and properly disposed of.
 - Store batteries in one of our fire proof bags. Fully charged batteries should be placed in the individual bags.
-- Use the dedicated LiPo charger in **Balance charge mode** to ensure proper cell voltages and charging current.
+- Use the dedicated LiPo charger in **balance charge mode** to ensure proper cell voltages and charging current.
 - Be aware of the "Metal fire" fire extinguisher in the shop. This is the proper way to extinguish a LiPo battery fire.
 - Actively prevent the puncture of the batteries. Design their enclosure to be free of sharp edges and protect the batteries from the mechanical systems.
 
@@ -30,7 +30,10 @@ Unlike other battery technologies, LiPo batteries have a relatively large voltag
 | ------------- | ------- |
 | Fully Charged | 4.2V    |
 | Storage       | 3.8V    |
+| "Nominal"     | 3.7V    |
 | Discharged    | 3.3V    |
+
+The nominal voltage is just the average cell voltage which is useful for calculating energy capacity.
 
 ## LiPo Storage
 Storing LiPo batteries fully charged or fully discharged is not good for the lifetime of a battery. **A battery should be stored with a cell voltage of 3.8V to maximize battery lifetime**. An improperly stored battery will slowly start to puff. A puffed LiPo battery should immediately be safely discharged and properly disposed of. However, it is also necessary to keep charged batteries on hand for use with the robot, and it is safe keep them fully charged for testing days or the days of competition. Batteries at 3.8V can still be used for small scale testing, but you must be careful to not go below 3.3V.
