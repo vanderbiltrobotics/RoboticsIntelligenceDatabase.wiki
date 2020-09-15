@@ -2,13 +2,13 @@
 * [Crimping](Crimping)
 * [Anderson Powerpoles](Anderson-Powerpoles)
 * [Weather Pack Connectors](Weather-Pack-Connectors)
+* [Mizu-P25 Connectors](Mizu-P25)
 * [LiPo Batteries](LiPo-Batteries)
 
 ### Random Videos
 [Intro to Microcontrollers](https://www.youtube.com/watch?v=CmvUY4S0UbI)
 
 ### Work in Progress
-* [Mizu-P25 Connectors](Mizu-P25)
 * [Everything about Wire](Wire)
 
 ### To be completed
