@@ -22,7 +22,7 @@ We most frequently use the PP45 housing because it is the smallest in the Powerp
 ## Retention Clips
 ![](https://powerwerx.azureedge.net/powerwerxpictures/powerwerx-retention-clips-for-pp153045-anderson-power-powerpole-connectors__7582_580.jpg)
 
-Securse PP45 housings together. ***Should be used on all PP45 housings on a robot.*** Robots produce a lot of vibration which is not ideal for connectors which can slip apart. This mechanism ensures that wire cannot accidentally become disconnected or mistaken disconnected by members of other subteams.
+Secures PP45 housings together. ***Should be used on all PP45 housings on a robot.*** Robots produce a lot of vibration which is not ideal for connectors which can slip apart. This mechanism ensures that wire cannot accidentally become disconnected or mistaken disconnected by members of other subteams.
 
 ## PP75
 ![](https://powerwerx.azureedge.net/powerwerxpictures/75-amp-redblack-anderson-powerpole-connectors_580.jpg)
