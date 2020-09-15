@@ -1,0 +1,36 @@
+## What are Mizu-P25 connectors?
+We use the Molex Mizu-P25 Mini connectors for signal level wires, such as CAN Bus. These connectors very small size makes them ideal for minimizing space requirements. The connectors are also fully sealed against water and dust. An integrated retention mechanism ensures a good connection and prevents accidental disconnection. Unlike the Weather Pack Connectors, no seal is attached to each wire because the seal is integrated in the back of the connector. The series consists of three components: connectors, terminals, and tools.
+
+![](https://www.molex.com/mx_upload/family/splash_proof/WtoW_WaterProof_Mizu-P25_hpi.jpg)
+
+## Connectors
+The connectors come in male and female variants called plugs and receptacles.
+### Plug
+![](https://www.molex.com/mx_upload/family/splash_proof/MizuP25_Plug_Hsg_52266_smi.jpg)
+### Receptacle
+![](https://www.molex.com/mx_upload/family/splash_proof/MizuP25_Recpt_Hsg_52213_smi.jpg)
+
+## Terminals
+The terminals come in male and female variants. Unlike other connectors, the Mizu-P25 terminals only come in one size which supports either 22 or 20 AWG wire. The **male terminals fit in the plug housing**, and the **female terminals fit in the receptacle housing**.
+### Male
+![](https://www.molex.com/pdm_docs/iso/50147a.gif)
+### Female
+![](https://www.molex.com/pdm_docs/iso/50148a.gif)
+
+## Assembly Instructions
+See [this specification](https://www.molex.com/pdm_docs/as/AS-50147-001-001.pdf) for proper crimp images. See [this guide](https://www.molex.com/pdm_docs/as/AS-52213-001-001.pdf) for complete assembly instructions, including diagrams of the correct orientation of crimps in the housings.
+
+1. Crimp terminals onto wires and verify good crimp (See crimp specification)
+2. Insert terminals into housing in the correct orientation (See assembly guide)
+3. Push in the end cap of the housing (See assembly guide)
+
+## Tools
+### Crimper
+This crimper is stupidly expensive. Please treat it well and don't lose it. It makes crimping the tiny connection relatively easy, and it's virtually impossible to crimp without this specialized tool.
+
+![](https://www.molex.com/pdm_docs/iso/Type4D_iso.gif)
+
+### Extraction Tool
+See page 6 of [this guide](https://www.molex.com/pdm_docs/ats/ATS-638132700-001.pdf) on how to use this tool. We don't currently own this tool, but you could probably replicate it.
+
+![](https://www.molex.com/pdm_docs/iso/638132700_ISO.gif)
