@@ -3,6 +3,10 @@ Anderson Powerpoles are a common brand of electrical connectors. Anderson connec
 
 Powerpole housings and crimps can be relatively expensive. Crimps can only be used once, but **Powerpole housings are all reusable**. See the extraction tool for how to extract crimps from the housings. With the larger connectors, a small flat head screw driver can fulfill the same purpose.
 
+## How to install Anderson Powerpoles
+This video is great! I highly recommend watching all of it because he does a great job at explaining all of the small details you need to know.
+[![](http://img.youtube.com/vi/QzLvdR6X81k/0.jpg)](http://www.youtube.com/watch?v=QzLvdR6X81k "")
+
 ## PP45
 ![](https://powerwerx.azureedge.net/powerwerxpictures/45-amp-unassembled-redblack-anderson-powerpole-connectors_580.jpg)
 
