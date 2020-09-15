@@ -1,4 +1,7 @@
 ### Electrical Topics
+* [Crimping](Crimping)
+
+### Random Videos
 [Intro to Microcontrollers](https://www.youtube.com/watch?v=CmvUY4S0UbI)
 
 ### To be completed
