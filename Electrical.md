@@ -2,7 +2,7 @@
 * [Crimping](Crimping)
 * [Anderson Powerpoles](Anderson-Powerpoles)
 * [Weather Pack Connectors](Weather-Pack-Connectors)
-* [Mizu-P25 Connectors](Mizu-P25)
+* [Mizu-P25 Connectors](Mizu-P25-Connectors)
 * [LiPo Batteries](LiPo-Batteries)
 
 ### Random Videos
