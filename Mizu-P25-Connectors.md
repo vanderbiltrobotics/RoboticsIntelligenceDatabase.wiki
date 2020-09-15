@@ -34,3 +34,6 @@ This crimper is stupidly expensive. Please treat it well and don't lose it. It m
 See page 6 of [this guide](https://www.molex.com/pdm_docs/ats/ATS-638132700-001.pdf) on how to use this tool. We don't currently own this tool, but you could probably replicate it.
 
 ![](https://www.molex.com/pdm_docs/iso/638132700_ISO.gif)
+
+## Buying Them
+You can either find them on [Mouser](https://www.mouser.com/) by searching their part number or buy them from [Waytek](https://www.waytekwire.com/products/17/Molex-Mizu-P-25-Connectors/). In the past, I found that either the crimps or the housings were cheaper from one or the other and bought from both. On Mouser, when buying terminals ensure you are buying the reel version, which will be significantly cheaper and individual pieces.
