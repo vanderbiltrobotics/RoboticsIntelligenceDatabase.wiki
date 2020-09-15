@@ -2,21 +2,30 @@
 Weather Pack Connectors are electrical connectors which we use for high current applications such as motors. These connectors are ideal for use on our robot because they are fully sealed against water and dust ingress. Dust protection is ideal for ensuring good electrical connections in a dusty environment and is worth points in the competition. The Weather Pack system consists of four parts: connectors, terminals, seals, and tools.
 
 ## Connectors
-Weather Pack Connectors come in both male and female variants, called towers and shrouds. The connectors come in a variety of configurations with different numbers of positions (terminals). The shroud has a green seal which forms the dust protection when mated with the shroud. **Note that connectors are easily reusable and reconfigurable** with the extraction tool.
+Weather Pack Connectors come in both male and female variants, called towers and shrouds. The connectors come in a variety of configurations with different numbers of positions (terminals). The shroud has a green seal which forms the dust protection only when mated with the shroud. **Note that connectors are easily reusable and reconfigurable** with the extraction tool.
 ### Tower
 ![](https://www.whiteproducts.com/images/connectors_files/205_WPT-2-203.jpg)
 ### Shroud
 ![](https://www.whiteproducts.com/images/connectors_files/210_WPS-2-203.jpg)
 
 ## Terminals
-Weather Pack terminals are crimped onto wires before being inserted into a housing. The terminals come in three sizes to support different sizes of wire: 20-18 AWG, 16-14 AWG, and 12-10 AWG. Terminals must be crimped onto the wire with the correct tool to ensure a proper fit into the housing and a good electrical connection.
+Weather Pack terminals are crimped onto wires before being inserted into a housing. The terminals come in three sizes to support different sizes of wire: 20-18 AWG, 16-14 AWG, and 12-10 AWG. Terminals must be crimped onto the wire with the correct tool to ensure a proper fit into the housing and a good electrical connection. The front half of the terminal is crimped to the bare conductor, and the rear half of the terminal is crimped to the wire insulation and seal.
 ### Male
 ![](https://www.whiteproducts.com/images/terminalsseals_files/200_WPM-12-WPM-15-203.jpg)
 ### Female
 ![](https://www.whiteproducts.com/images/terminalsseals_files/200_WPF-12-WPF-15-203.jpg)
+### Terminal Ready to be Crimped
+![](https://www.whiteproducts.com/images/faq_files/205_Weather-Pack-Crimp-2-203.jpg)
+### Properly Crimped Terminal
+![](https://www.whiteproducts.com/images/faq_files/440_Perfect_Crimp_435.jpg)
 
 ## Seals
-Seals are placed on the wire at the back of the terminal to ensure a seal at the back of the housing. Seals should be placed over the wire before stripping and crimping. The seal should only be on the insulation of the wire and not the bare conductor. Seals come in color coded versions for different sizes of wire: Green 20-18 AWG, Gray 16-14 AWG, and Blue 12-10 AWG.
+Seals are placed on the wire at the back of the terminal to ensure a seal at the back of the housing. Seals should be placed over the wire before stripping and crimping. The seal should only be on the insulation of the wire and not the bare conductor. Seals come in color coded versions for different sizes of wire:
+| Color | Wire AWG |
+| ----- | -------- |
+| Green | 20-18    |
+| Gray  | 16-14    |
+| Blue  | 12-10    |
 
 ![](https://www.whiteproducts.com/images/terminalsseals_files/281_Weather_Pack_Seals_278.jpg)
 
