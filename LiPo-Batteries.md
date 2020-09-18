@@ -1,6 +1,6 @@
 ## What are LiPo Batteries?
 Lithium polymer batteries (commonly called LiPo) are frequently used in drones and other places where maximizing energy capacity per weight and volume is necessary. We have used LiPo batteries on our robot for this same reason. A Lead-Acid battery, a kind frequently used on cars, will weight and take up the space 2-3x of an equivalent capacity LiPo battery. Alternative battery technologies such as lithium-ion or LiFePO4 are interesting, but the wide spread use of LiPo batteries in drones and RC cars makes the price much more affordable. However, LiPo batteries can also be very dangerous if mishandled.
-![](https://cdn-global-hk.hobbyking.com/media/catalog/product/cache/1/image/660x415/17f82f742ffe127f42dca9de82fb58b1/1/9/191708.jpg)
+![](https://www.epectec.com/images/battery-comparison-energy-density.jpg)
 
 ## Safety Warnings
 LiPo batteries are perfectly safe if treated properly, but it is important to know the potential risks and take measures to mitigate them. Here is an example of what happens if a LiPo battery is punctured. Note that this battery is much smaller than the capacity of batteries which we normally use.
