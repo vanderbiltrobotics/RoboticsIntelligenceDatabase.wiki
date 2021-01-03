@@ -11,6 +11,7 @@ Your hostname will become your computer/VM's unique identifier on the VPN. Perso
 - [Set Windows Hostname](https://www.cnet.com/how-to/how-to-change-your-computers-name-in-windows-10/)
 
 **2. Install Tailscale**
+
 Skip the directions to login on Windows or MacOS. On Linux, skip `sudo tailscale up` for now and complete steps 3 and 4 before using the VPN.
 [Download Tailscale](https://tailscale.com/download)
 
