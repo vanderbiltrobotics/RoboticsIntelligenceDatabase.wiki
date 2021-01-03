@@ -12,8 +12,9 @@ Your hostname will become your computer/VM's unique identifier on the VPN. Perso
 
 **2. Install Tailscale**
 
-Skip the directions to login on Windows or MacOS. On Linux, skip `sudo tailscale up` for now and complete steps 3 and 4 before using the VPN.
-[Download Tailscale](https://tailscale.com/download)
+- [Download Tailscale](https://tailscale.com/download)
+- On Linux, skip `sudo tailscale up` for now and you do not need to use the Admin Console.
+- Skip the directions to login on Windows or MacOS.
 
 **3. Ask the team's VPN administrator for a unique authentication key**
 
