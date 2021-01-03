@@ -7,7 +7,7 @@ Your computer's hostname will become it's unique identifier on the VPN. Personal
 - [Set Windows Hostname](https://www.cnet.com/how-to/how-to-change-your-computers-name-in-windows-10/)
 
 2. Install Tailscale
-- Note: The VPN should always be installed inside of your computer's main operating systems, not inside a VM. This will prevent certain connection issues and ensure the best performance.
+- Note: The VPN should usually be installed inside of your computer's main operating systems, not inside a VM. This will prevent certain connection issues and ensure the best performance. The only exception would be if you need to communicate directly from one VM to another VM, then it should be installed in both VMs.
 [Download Tailscale](https://tailscale.com/download)
 
 3. Connect to the Team's VPN
