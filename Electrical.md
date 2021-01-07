@@ -4,6 +4,7 @@
 * [Weather Pack Connectors](Weather-Pack-Connectors)
 * [Mizu-P25 Connectors](Mizu-P25-Connectors)
 * [LiPo Batteries](LiPo-Batteries)
+* [CAN Bus](CAN-Bus)
 
 ### Random Videos
 [Intro to Microcontrollers](https://www.youtube.com/watch?v=CmvUY4S0UbI)
@@ -16,6 +17,5 @@
 * [Common Components](Common-Electrical-Components)
 * [Tools](Electrical-Tools)
 * [Design Process](Electrical-Design-Process)
-* [CAN Bus](CAN-Bus)
 * [Talon SRX](Talon-SRX)
 
