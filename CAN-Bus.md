@@ -17,9 +17,14 @@ A topology may also be chosen to limit the damage if part of the CAN bus becomes
 ## Bus Termination
 Notice in the image above the 120Ω resistors at each end of the bus. These resistors are called the terminating resistors. **A CAN bus will not function without at least one terminating resistor**. Typically interfacing devices, such as a CAN-to-USB adapter, will contain an optional terminating resistor. Because a network should contain a maximum of two resistors, you usually must manually enable the resistor with a jumper. A robust CAN bus, such as the final robot, must also contain a terminating resistor at the end of the bus. However when doing testing on a bench or with a relatively short bus, the second resistor can be considered optional.
 
-## Cable selection
-- What is a differential pair
-- Twisted shield pair
+## Cable Selection
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/ISO11898-2.svg/1280px-ISO11898-2.svg.png)
+
+CAN uses differential signaling to reduce interference from noise and avoid other issues. In normal signal wires, the wire is either high or low relative to a common ground. This can cause issues when devices do not share a common ground. Even if devices do share a ground, it might be at a slightly different voltage because of voltage drops across the wires connecting them. Differential signaling eliminates this issue by communicating bits as a difference in voltage between two wires. The two wires are called CAN High and CAN Low because neither wire is actually ground.
+
+![](https://showmecables-static.scdn3.secure.raxcdn.com/media/catalog/product/cache/0aa466c0d56d23d446bcd4aa4538d2f7/2/5/25291b34.jpg)
+
+The wires selected to carry a CAN bus should always be a twisted-shielded pair. Twisting of wires ensures that if electrical noise induces a voltage in one wire, an equal and opposite voltage will be induced in the other wire. Because of differential signaling the resulting differential voltage will be unaffected by noise. Shielding additionally protects wires from induced voltages. For maximum effectiveness, the shielding should be electrically connected to ground, but it is usually not necessary for our use-case.
 
 ## Interfacing with the CAN Bus
 - CAN Hats
