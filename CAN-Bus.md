@@ -27,8 +27,26 @@ CAN uses differential signaling to reduce interference from noise and avoid othe
 The wires selected to carry a CAN bus should always be a twisted-shielded pair. Twisting of wires ensures that if electrical noise induces a voltage in one wire, an equal and opposite voltage will be induced in the other wire. Because of differential signaling the resulting differential voltage will be unaffected by noise. Shielding additionally protects wires from induced voltages. For maximum effectiveness, the shielding should be electrically connected to ground, but it is usually not necessary for our use-case.
 
 ## Interfacing with the CAN Bus
-- CAN Hats
-- CANable (Link to documentation on how to program it)
+Unlike Ethernet, computers do not usually come with a CAN bus interface, and connecting our laptops or Raspberry Pi's to a CAN network requires a specialized adapter. Here is a list of some possible adapters:
+
+### [CANable](https://canable.io/)
+
+![](https://canable.io/images/canable-usb-scaled.jpg)
+
+The CANable is our preferred adapter because it's USB interface allows it work with all of our boards and computers. Make sure you see [the documentation](https://canable.io/getting-started.html) on how to configure the terminating resistor and program the firmware.
+
+### [Copperhill CAN Hat](https://copperhilltech.com/pican-2-can-bus-interface-for-raspberry-pi/)
+
+![](https://cdn10.bigcommerce.com/s-7f2gq5h/products/78/images/262/pican2_controller_area_network_can_bus_interface_for_raspberry_pi__42528.1455480698.500.750.jpg)
+
+Copperhill makes a variety of CAN hats for Raspberry Pi. Some of them include a voltage regulator (SMPS) to also power the Raspberry Pi off of a battery.
+
+### [RS485 CAN Hat](https://www.amazon.com/RS485-CAN-HAT-Long-Distance-Communication/dp/B07VMB1ZKH)
+
+![](https://www.waveshare.com/media/catalog/product/cache/1/image/560x560/9df78eab33525d08d6e5fb8d27136e95/r/s/rs485-can-hat-1_4.jpg)
+
+We have not used this CAN Hat but, it looks like a promising low-cost option.
+
 - Hero Board
 
 ## CAN in Linux
