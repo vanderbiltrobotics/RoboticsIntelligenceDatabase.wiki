@@ -47,13 +47,29 @@ Copperhill makes a variety of CAN hats for Raspberry Pi. Some of them include a 
 
 We have not used this CAN Hat but, it looks like a promising low-cost option.
 
-- Hero Board
+### [Hero Board](https://www.ctr-electronics.com/hro.html)
+
+![](https://www.ctr-electronics.com/media/catalog/product/cache/1/image/265x265/c96a280f94e22e3ee3823dd0a1a87606/h/r/hro3.png)
+
+The Hero Board is the most reliable way of upgrading the firmware on our CTRE motor controllers.
 
 ## CAN in Linux
-- SocketCAN
-- Bringing up a CAN interface (Configuing speed)
-- Automatically Bringing up the interface
-- Useful commands (Check bus utilization)
+In Linux the SocketCAN driver is responsible for enabling communication with CAN devices. You can install SocketCAN its related utilities with `sudo apt install can-utils`. See the SocketCAN documentation for issues related to CAN in Linux.
+
+### Bringing up a CAN Interface
+If you have SocketCAN installed, when you connect a CAN adapter you should immediately see the device along with other network devices in `ifconfig` or `ip a`. In these utilities you will see it initially listed as DOWN. Before you can use the interface, you need to configure the link speed and then tell Linux to enable it. For more information see [Bringing CAN interface up](https://elinux.org/Bringing_CAN_interface_up) or the [CANable documentation](https://canable.io/getting-started.html#socketcan-linux).
+```
+ $ sudo ip link set can0 type can bitrate 1000000 # Set link speed to 1Mb/s
+ $ sudo ip link set up can0
+```
+ 
+### Automatically Bringing up the Interface
+Unless you configure Linux, you will need to manually enable the interface after each restart. See [this](https://github.com/linux-can/can-utils/issues/68) for possible ideas and update this documentation if it works.
+
+### Useful Commands
+The `can-utils` package includes all kinds of useful commands. See [here for a full list](https://github.com/linux-can/can-utils).
+
+- canbusload : calculate and display the CAN busload
 
 ## Additional Reading
 - [Introduction to CAN by Copperhill](https://copperhilltech.com/a-brief-introduction-to-controller-area-network)
