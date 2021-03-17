@@ -29,3 +29,8 @@ Run the following command, replacing `<auth-key>` with your key.
 After installing Tailscale, you should immediately be able to communicate with other devices on the VPN. Each device is automatically assigned a unique virtual IP address of the form `100.x.y.z`. This address will always remain the same. You can find your virtual IP address by following [this guide](https://tailscale.com/kb/1033/ip-and-dns-addresses). You can communicate with other computers on the VPN by using their unique virtual IP address. You can also use a feature called Magic DNS that will automatically resolve computer hostnames to virtual IP address. If Magic DNS is working, you should be able to just use the hostname of the device you want to connect to anywhere that you would normally use an IP address.
 
 Tailscale will automatically configure itself to startup automatically, and it does not need to be manually started or configured after initial installation. If you decide to uninstall Tailscale, you can use [this guide](https://tailscale.com/kb/1069/uninstall).
+
+# Troubleshooting
+1. Unable to connect to any other devices
+
+Make sure that you didn't sign-in to Tailscale using your own email address. In order to be on the same network as the team you need to authenticate using a one-time authentication key. To verify that it is working you can do `tailscale status` to view a list of other devices on the network or use `tailscale ping <host_name>` to check connectivity to a specific host.
