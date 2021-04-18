@@ -46,7 +46,7 @@ The nominal voltage is just the average cell voltage which is useful for calcula
 
 Storing LiPo batteries fully charged or fully discharged is not good for the lifetime of a battery. **A battery should be stored with a cell voltage of 3.8V to maximize battery lifetime**. An improperly stored battery will slowly start to puff. A puffed LiPo battery should immediately be safely discharged and properly disposed of. However, it is also necessary to keep charged batteries on hand for use with the robot, and it is safe keep them fully charged for testing days or the days of competition. Batteries at 3.8V can still be used for small scale testing, but you must be careful to not go below 3.3V.
 
-# Over-discharge
+## Over-discharge
 The voltage of each individual cell should never go below 3V or you risk permanent damage to the cells. Specifically over-discharging a LiPo significantly increases the internal resistance of the battery. This resistance causes the battery to produce additional heat whenever it is being charged or discharged. If the temperature gets too hot, you risk the battery catching fire. Additionally, heat will accelerate the deterioration of the battery and cause it to puff more quickly. It may be possible to recharge and continue using an over-discharged battery, but it should be carefully monitored at all times to ensure that it does not get too hot or dangerously puff.
 
 ## Additional Resources
