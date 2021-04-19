@@ -5,12 +5,10 @@
 * [Mizu-P25 Connectors](Mizu-P25-Connectors)
 * [LiPo Batteries](LiPo-Batteries)
 * [CAN Bus](CAN-Bus)
+* [Everything about Wire](Wire)
 
 ### Random Videos
 [Intro to Microcontrollers](https://www.youtube.com/watch?v=CmvUY4S0UbI)
-
-### Work in Progress
-* [Everything about Wire](Wire)
 
 ### To be completed
 * [Single-Board Computers](Single-Board-Computers)
