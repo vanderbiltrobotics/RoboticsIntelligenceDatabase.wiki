@@ -1,11 +1,11 @@
 ### Electrical Topics
+* [Everything about Wire](Wire)
+* [CAN Bus](CAN-Bus)
+* [LiPo Batteries](LiPo-Batteries)
 * [Crimping](Crimping)
 * [Anderson Powerpoles](Anderson-Powerpoles)
 * [Weather Pack Connectors](Weather-Pack-Connectors)
 * [Mizu-P25 Connectors](Mizu-P25-Connectors)
-* [LiPo Batteries](LiPo-Batteries)
-* [CAN Bus](CAN-Bus)
-* [Everything about Wire](Wire)
 
 ### Random Videos
 [Intro to Microcontrollers](https://www.youtube.com/watch?v=CmvUY4S0UbI)
