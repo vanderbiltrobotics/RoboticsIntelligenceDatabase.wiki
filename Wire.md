@@ -30,3 +30,6 @@ We prefer to use high strand count wire because it's flexibility makes it easier
 
 ## Cable
 A cable is made up of multiple wires, referred to as conductors. Each conductor is electrically isolated from each other conductor. Ethernet cables are an excellent example of a cable. Cable is convenient for when multiple wire need to be routed from one place to another, such as to the screen and button of one of our electrical boxes. Cable is not usually used for power wires because cable is not usually made for large wires. You can also create your own cable by simply twisting wires together.
+
+## Buying wire
+Wire can be bought from many different sources. Ensure when purchasing wire that you are buying copper wire and not cheap aluminum wire. Search for "silicone flexible wire" and you will get the best results. Silicone refers to the type of plastic used as insulation. Flexible refers to the high-strand count. You can find surprisingly flexible wire of almost any gauge of this type.
